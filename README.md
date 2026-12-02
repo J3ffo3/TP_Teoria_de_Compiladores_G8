@@ -4,6 +4,10 @@ Voltio es un DSL disenado para el calculo, verificacion dimensional y dimensiona
 
 Proyecto del curso Teoria de Compiladores (1ACC0218), UPC, ciclo 2026-2.
 
+## VIDEO DEMO
+
+https://github.com/user-attachments/assets/42e4988f-67b7-42a4-bb61-44e2500decfa
+
 ## Estado del Proyecto (Hito 2 / Hito 3)
 - Gramatica en forma estandar BNF pura (`grammar/Voltio.g4`, 110 producciones sin `?`, `*`, `+` ni subreglas agrupadas).
 - Analizador lexico y sintactico en ANTLR4 (`src/generated/`).
